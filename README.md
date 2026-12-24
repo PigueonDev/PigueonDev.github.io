@@ -1,0 +1,1 @@
+# Cristhopher Rubio · Portafolio ASCII\n\n[Ver portafolio](https://pigueondev.github.io/)\n\nHTML, CSS y JavaScript sin dependencias. Usa `help` para explorar los comandos de la terminal. El archivo `cv.js` contiene el PDF público descargable.\n
