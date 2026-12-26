@@ -131,5 +131,5 @@ out.textContent=c==='help'||!c?'about · perfil | projects · proyectos | quadca
 document.querySelector('form').onsubmit=e=>{e.preventDefault();execute(field.value)};
 for(const c of ['help','projects','quadcast','sgr','skills','github','cv','contact','clear']){const btn=document.createElement('button');btn.textContent=c;btn.onclick=()=>execute(c);keys.append(btn)}
 const rgb=document.querySelector('#rgb'),mic=document.querySelector('.mic pre');function setRGB(on){mic.style.animationPlayState=on?'running':'paused';rgb.textContent=on?'Pausar color':'Animar color'}setRGB(!matchMedia('(prefers-reduced-motion: reduce)').matches);rgb.onclick=()=>setRGB(mic.style.animationPlayState==='paused');</script>
-<script src="cv.js"></script></body>
+<script src="cv.js?v=ff6a03db71ee"></script></body>
 </html>
